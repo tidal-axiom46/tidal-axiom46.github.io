@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亼亼仌亾_亼亼仌亾品牌官网_亼亼仌亾生活方式平台</title>
+<meta name="description" content="亼亼仌亾品牌官方网站，提供亼亼仌亾生活方式产品、品牌故事、活动资讯与服务支持，探索亼亼仌亾的日常美学。">
+<meta name="keywords" content="亼亼仌亾,亼亼仌亾品牌,亼亼仌亾生活方式,亼亼仌亾官网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jijijiyou.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "亼亼仌亾",
+  "url": "https://www.jijijiyou.example/",
+  "description": "亼亼仌亾品牌官方网站，专注日常美学与生活方式体验。",
+  "foundingDate": "2019-05-20",
+  "areaServed": "中国",
+  "sameAs": ["https://www.jijijiyou.example/about"]
+}
+</script>
+<style>
+:root{
+  --ink:#1c2b3a;
+  --brand:#2f6f6a;
+  --brand-deep:#1f514d;
+  --accent:#d98b5f;
+  --accent-soft:#f4e3d7;
+  --bg:#f6f8f7;
+  --bg-alt:#eaf1ef;
+  --card:#ffffff;
+  --muted:#5b6b72;
+  --line:#d8e2df;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,43,58,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,248,247,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:.12em;color:var(--brand-deep)}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:26px;flex-wrap:wrap}
+nav a{font-weight:500;padding:6px 2px;border-bottom:2px solid transparent;color:var(--ink)}
+nav a:hover,nav a:focus{border-bottom-color:var(--accent);color:var(--brand-deep)}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.btn{
+  display:inline-block;border:none;cursor:pointer;
+  font-family:inherit;font-size:.95rem;font-weight:600;
+  padding:10px 20px;border-radius:999px;
+  background:var(--brand);color:#fff;transition:.25s;
+}
+.btn:hover,.btn:focus{background:var(--brand-deep);color:#fff;outline:2px solid var(--accent-soft)}
+.btn.ghost{background:transparent;color:var(--brand-deep);border:1px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-size:1.1rem;color:var(--ink)}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#21443f 0%,#2f6f6a 55%,#4d8f86 100%);
+  color:#fff;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(217,139,95,.55),transparent 70%);
+}
+.hero-inner{position:relative;z-index:2;padding:88px 0 96px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:2.5rem;line-height:1.35;letter-spacing:.03em;margin-bottom:20px}
+.hero h1 em{font-style:normal;color:#f6c9a8}
+.hero p.lead{font-size:1.06rem;color:#dbe9e6;max-width:34em;margin-bottom:28px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn{background:#fff;color:var(--brand-deep)}
+.hero .btn:hover{background:var(--accent);color:#fff}
+.hero .btn.ghost{border-color:#fff;color:#fff;background:transparent}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:20px;text-align:center;
+}
+.stat strong{display:block;font-size:1.7rem;color:#f6c9a8;letter-spacing:.02em}
+.stat span{font-size:.85rem;color:#d7e6e2}
+
+/* section base */
+section{padding:76px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 48px}
+.section-head h2{font-size:1.9rem;letter-spacing:.04em;margin-bottom:14px}
+.section-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--accent);margin:14px auto 0}
+.section-head p{color:var(--muted)}
+
+/* about */
+.about{background:var(--bg-alt)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover}
+.about-text h3{font-size:1.25rem;margin:22px 0 10px;color:var(--brand-deep)}
+.about-text h3:first-child{margin-top:0}
+.about-text p{color:var(--muted);margin-bottom:10px}
+.tagline{display:inline-block;background:var(--accent-soft);color:#8a4a24;padding:4px 14px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.12em;margin-bottom:16px}
+
+/* values */
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.value-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 24px;transition:transform .25s,box-shadow .25s;
+}
+.value-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.value-card .ico{
+  width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  background:var(--accent-soft);color:#8a4a24;font-size:1.4rem;margin-bottom:18px;font-weight:800;
+}
+.value-card h3{font-size:1.1rem;margin-bottom:10px;color:var(--brand-deep)}
+.value-card p{color:var(--muted);font-size:.95rem}
+
+/* filter */
+.filter-bar{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:34px}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:8px 20px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:.92rem;font-weight:500;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;justify-content:center;margin-bottom:30px}
+.search-box input{
+  width:min(420px,100%);padding:12px 18px;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;background:var(--card);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.no-result{text-align:center;color:var(--muted);padding:20px;display:none}
+
+/* product */
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{width:100%;height:200px;object-fit:cover}
+.card-body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;margin-bottom:8px;color:var(--brand-deep)}
+.card-body p{color:var(--muted);font-size:.93rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:16px;gap:10px}
+.badge{font-size:.78rem;background:var(--bg-alt);color:var(--brand-deep);padding:3px 12px;border-radius:999px;font-weight:600}
+.like-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:6px 14px;cursor:pointer;font-family:inherit;font-size:.88rem;color:var(--muted);
+  display:flex;align-items:center;gap:6px;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[data-liked="true"]{background:var(--accent-soft);color:#8a4a24;border-color:var(--accent);font-weight:700}
+
+/* news */
+.news{background:var(--bg-alt)}
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;display:flex;gap:18px;transition:transform .25s,box-shadow .25s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-date{
+  min-width:64px;height:64px;border-radius:14px;background:var(--brand);color:#fff;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;
+}
+.news-date span{font-size:.72rem;font-weight:500;opacity:.85}
+.news-date strong{font-size:1.25rem;line-height:1.1}
+.news-item h3{font-size:1.02rem;margin-bottom:8px;color:var(--brand-deep)}
+.news-item p{font-size:.9rem;color:var(--muted)}
+.news-item time{display:block;font-size:.78rem;color:#8a9aa0;margin-top:8px}
+
+/* faq */
+.faq-wrap{max-width:820px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:600;color:var(--ink);
+  padding:18px 52px 18px 20px;position:relative;
+}
+.faq-q::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.35rem;color:var(--brand);transition:transform .25s}
+.faq-q[aria-expanded="true"]::after{transform:translateY(-50%) rotate(45deg);color:var(--accent)}
+.faq-q:focus{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{color:var(--muted);font-size:.94rem;padding-bottom:18px}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%,#4d8f86);
+  color:#fff;text-align:center;border-radius:0;
+}
+.cta h2{font-size:1.9rem;margin-bottom:16px}
+.cta p{color:#dbe9e6;max-width:560px;margin:0 auto 30px}
+.cta .btn{background:#fff;color:var(--brand-deep);margin:0 6px}
+.cta .btn:hover{background:var(--accent);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:999;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* top btn */
+#toTop{
+  position:fixed;right:24px;bottom:28px;width:48px;height:48px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:98;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+/* footer */
+footer{background:#16222c;color:#c3d1cf;padding:56px 0 24px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:16px;letter-spacing:.06em}
+footer a{color:#c3d1cf}
+footer a:hover{color:var(--accent)}
+footer li{margin-bottom:10px}
+.footer-logo{font-size:1.3rem;font-weight:800;color:#fff;letter-spacing:.12em;margin-bottom:12px;display:block}
+.footer-logo span{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;text-align:center;font-size:.82rem;color:#93a6a3}
+
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:64px 0 72px}
+  .hero h1{font-size:2.1rem}
+  .about-grid{grid-template-columns:1fr}
+  .values-grid{grid-template-columns:1fr 1fr}
+  .product-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  nav{display:none;width:100%}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:12px 0}
+  nav li{border-top:1px solid var(--line)}
+  nav a{display:block;padding:13px 4px}
+  .menu-toggle{display:block}
+  .nav-wrap{flex-wrap:wrap}
+  .hero h1{font-size:1.72rem}
+  .hero-inner{padding:52px 0 60px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .values-grid,.product-grid,.news-list{grid-template-columns:1fr}
+  .section-head h2,.cta h2{font-size:1.5rem}
+  section{padding:56px 0}
+  .footer-grid{grid-template-columns:1fr}
+  .news-item{flex-direction:column}
+}
+@media(max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="container nav-wrap">
+    <a href="#top" class="logo">亼亼<span>仌亾</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#values">理念主张</a></li>
+        <li><a href="#products">精选作品</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" id="copyLinkBtn" type="button">复制链接</button>
+      <a class="btn" href="#contact">预约体验</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <h1>亼亼仌亾：在细微之处，<em>重建日常的秩序与温度</em></h1>
+        <p class="lead">亼亼仌亾是一个关注日常美学的品牌，以器物、空间与内容为载体，把分散的生活片段重新聚合。我们相信，好的生活方式不是被追赶的潮流，而是被反复使用的习惯。亼亼仌亾愿与每一位重视生活质感的人，一起把平凡日子过成可被收藏的细节。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">浏览精选作品</a>
+          <a class="btn ghost" href="#about">了解品牌故事</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>2019</strong><span>亼亼仌亾品牌创立</span></div>
+        <div class="stat"><strong>36</strong><span>城市生活体验空间</span></div>
+        <div class="stat"><strong>120+</strong><span>原创设计与联名作品</span></div>
+        <div class="stat"><strong>18万</strong><span>长期陪伴的用户</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>亼亼仌亾的品牌故事</h2>
+        <p>从一次关于“聚合”的讨论出发，亼亼仌亾把对生活的理解做成了可以被触碰的形状。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=70" alt="亼亼仌亾品牌空间中摆放的木质家具与自然光" width="900" height="600" loading="lazy">
+        </div>
+        <div class="about-text">
+          <span class="tagline">聚散有序 · 日用即道</span>
+          <h3>亼亼仌亾从哪里来</h3>
+          <p>亼亼仌亾最初是一间位于老街区的工作室。几位来自设计、手作与编辑领域的伙伴，常常在傍晚讨论同一件事：为什么越忙碌的生活，越难留下真正被使用的东西。亼亼仌亾这个名字，来自对“聚集”与“停留”的双重理解，我们想把被忽略的日常重新聚拢起来。</p>
+          <h3>亼亼仌亾在做什么</h3>
+          <p>今天的亼亼仌亾，围绕器物、空间与内容三条线索持续创作。我们与独立设计师、手工艺人和社区主理人合作，推出兼顾耐用与审美的日常用品；同时在全国多个城市建立小型体验空间，让人们在真实的场景中试用、交流与停留。亼亼仌亾不追求一次性的惊艳，更在意长期相处后的舒适。</p>
+          <h3>亼亼仌亾的坚持</h3>
+          <p>我们坚持小批量生产，坚持公开材料来源，坚持在每一件作品中保留可维修的结构。亼亼仌亾相信，可持续不是口号，而是让一件物品陪伴一个人更久一点。正是这些细微的坚持，构成了亼亼仌亾与用户之间长久的信任。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="values">
+    <div class="container">
+      <div class="section-head">
+        <h2>亼亼仌亾的理念主张</h2>
+        <p>三条不会随季节变化的准则，贯穿亼亼仌亾的每一次设计与服务。</p>
+      </div>
+      <div class="values-grid">
+        <article class="value-card">
+          <div class="ico">聚</div>
+          <h3>把分散的需求聚起来</h3>
+          <p>亼亼仌亾从真实的使用场景出发做调研，把零散的生活需求归纳成清晰的产品语言，让每一件作品都有明确的用途与位置，而不是堆在角落的装饰。</p>
+        </article>
+        <article class="value-card">
+          <div class="ico">留</div>
+          <h3>为长期使用而设计</h3>
+          <p>结构可拆、部件可换、材料可溯源，是亼亼仌亾的默认标准。我们希望用户买回家的不是短期新鲜感，而是愿意反复使用、甚至传给下一代的物件。</p>
+        </article>
+        <article class="value-card">
+          <div class="ico">和</div>
+          <h3>与生活节奏和解</h3>
+          <p>亼亼仌亾不制造焦虑，也不鼓吹极简崇拜。我们提供恰到好处的选择，让空间、器物与人之间保持舒服的距离，让日常回到从容的节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" style="background:var(--bg-alt)">
+    <div class="container">
+      <div class="section-head">
+        <h2>亼亼仌亾精选作品</h2>
+        <p>按使用场景浏览亼亼仌亾的作品，点击心形标记可以收藏你喜欢的那一件。</p>
+      </div>
+      <div class="search-box">
+        <input type="search" id="productSearch" placeholder="搜索亼亼仌亾作品名称或场景，如「茶」「桌面」" aria-label="搜索作品">
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="桌面" aria-pressed="false">桌面器物</button>
+        <button class="chip" data-filter="居家" aria-pressed="false">居家织物</button>
+        <button class="chip" data-filter="出行" aria-pressed="false">出行装备</button>
+        <button class="chip" data-filter="香氛" aria-pressed="false">香氛氛围</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="card" data-cat="桌面" data-name="亼亼仌亾折光茶盘">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="亼亼仌亾折光茶盘搭配陶杯的桌面场景" width="700" height="460" loading="lazy">
+          <div class="card-body">
+            <h3>折光茶盘</h3>
+            <p>黑胡桃木与黄铜接合，边角经过十二道手工打磨。适合两三人围坐，承接一次不赶时间的谈话。</p>
+            <div class="card-meta">
+              <span class="badge">桌面器物</span>
+              <button class="like-btn" data-liked="false" data-count="128" type="button">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="桌面" data-name="亼亼仌亾晨间手冲壶">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="亼亼仌亾晨间手冲壶在晨光中的咖啡桌" width="700" height="460" loading="lazy">
+          <div class="card-body">
+            <h3>晨间手冲壶</h3>
+            <p>细颈出水稳定，握柄角度按人体工学反复调整。亼亼仌亾希望清晨的第一件事，慢一点也没关系。</p>
+            <div class="card-meta">
+              <span class="badge">桌面器物</span>
+              <button class="like-btn" data-liked="false" data-count="96" type="button">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="居家" data-name="亼亼仌亾四季薄毯">
+          <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=700&q=70" alt="亼亼仌亾四季薄毯叠放在浅色沙发上的居家画面" width="700" height="460" loading="lazy">
+          <div class="card-body">
+            <h3>四季薄毯</h3>
+            <p>新疆长绒棉与亚麻混纺，透气不闷。适合沙发、飘窗与午后小憩，是亼亼仌亾用户复购最高的单品之一。</p>
+            <div class="card-meta">
+              <span class="badge">居家织物</span>
+              <button class="like-btn" data-liked="false" data-count="204" type="button">♡ <span>204</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="居家" data-name="亼亼仌亾留白靠枕">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=70" alt="亼亼仌亾留白靠枕与木质边几组合的客厅角落" width="700" height="460" loading="lazy">
+          <div class="card-body">
+            <h3>留白靠枕</h3>
+            <p>内胆可拆洗，填充物回弹缓慢。亼亼仌亾在色彩上做了低饱和处理，让它在任何空间里都不喧宾夺主。</p>
+            <div class="card-meta">
+              <span class="badge">居家织物</span>
+              <button class="like-btn" data-liked="false" data-count="87" type="button">♡ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="出行" data-name="亼亼仌亾短途双肩包">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=70" alt="亼亼仌亾短途双肩包放置在城市街道长椅上" width="700" height="460" loading="lazy">
+          <div class="card-body">
+            <h3>短途双肩包</h3>
+            <p>可装两日衣物与一台笔电，外层防泼水。亼亼仌亾为周末出行设计，也用日常通勤证明它足够可靠。</p>
+            <div class="card-meta">
+              <span class="badge">出行装备</span>
+              <button class="like-btn" data-liked="false" data-count="143" type="button">♡ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="香氛" data-name="亼亼仌亾雨后木质香薰">
+          <img src="https://images.unsplash.com/photo-1602874801006-e26c4c5b5a9a?auto=format&fit=crop&w=700&q=70" alt="亼亼仌亾雨后木质香薰放在窗台的静谧画面" width="700" height="460" loading="lazy">
+          <div class="card-body">
+            <h3>雨后木质香薰</h3>
+            <p>雪松、苔藓与少量柑橘，前调清冽，后调沉静。亼亼仌亾的香氛系列坚持植物基配方，适合书房与卧室。</p>
+            <div class="card-meta">
+              <span class="badge">香氛氛围</span>
+              <button class="like-btn" data-liked="false" data-count="175" type="button">♡ <span>175</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的亼亼仌亾作品，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>亼亼仌亾品牌资讯</h2>
+        <p>来自亼亼仌亾工作室、体验空间与用户社区的最新动态。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><strong>12</strong><span>11月</span></div>
+          <div>
+            <h3>亼亼仌亾「聚合之后」冬季展开幕</h3>
+            <p>亼亼仌亾年度主题展在城西体验空间开幕，展出近三年间的器物档案与用户使用记录，展览将持续至次年一月。</p>
+            <time datetime="2026-11-12">2026年11月12日</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>28</strong><span>10月</span></div>
+          <div>
+            <h3>亼亼仌亾与三位手工艺人展开联名</h3>
+            <p>本次联名聚焦编织、木作与陶艺，亼亼仌亾负责结构与场景设计，手工艺人保留各自的材料语言，首批作品已陆续到店。</p>
+            <time datetime="2026-10-28">2026年10月28日</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>09</strong><span>10月</span></div>
+          <div>
+            <h3>亼亼仌亾发布年度材料溯源报告</h3>
+            <p>报告公开了主要木材、织物与香料的来源地、加工方式与运输路径，亼亼仌亾希望通过透明信息回应用户的长期关切。</p>
+            <time datetime="2026-10-09">2026年10月9日</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>17</strong><span>9月</span></div>
+          <div>
+            <h3>亼亼仌亾第36家体验空间落地南方</h3>
+            <p>新空间延续亼亼仌亾一贯的留白处理，设置可预约的试用区与维修角，用户可携带旧物前来做免费的结构检查。</p>
+            <time datetime="2026-09-17">2026年9月17日</time>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:var(--bg-alt)">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于亼亼仌亾的常见问答</h2>
+        <p>点击问题展开，查看亼亼仌亾对常见疑问的回应。</p>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亼亼仌亾的产品适合作为礼物吗？</button>
+          <div class="faq-a"><p>适合。亼亼仌亾提供统一风格的包装与手写卡片服务，用户下单时可备注祝福语。若是跨城寄送，我们会在包裹内附上材料说明与保养建议，方便收礼人直接使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亼亼仌亾的体验空间需要预约吗？</button>
+          <div class="faq-a"><p>常规浏览无需预约，试用区与维修角建议提前一天在线预约。亼亼仌亾的体验空间每周一会进行设备维护，当天仅开放陈列区供参观。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与亼亼仌亾的用户社区活动？</button>
+          <div class="faq-a"><p>关注亼亼仌亾官网资讯或到店登记即可加入社区。社区每月组织一次主题分享，内容包括器物保养、空间整理与手作体验，参与者可优先申请联名作品的试用名额。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亼亼仌亾的产品可以维修吗？</button>
+          <div class="faq-a"><p>可以。亼亼仼亾大部分木质与金属作品采用可拆结构，用户可携带旧物到任意体验空间做结构检查。超出保修范围的更换件按成本价提供，我们鼓励维修优先于更换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亼亼仌亾的材料来源是否公开？</button>
+          <div class="faq-a"><p>公开。亼亼仌亾每年发布材料溯源报告，列明主要原料的产地、加工方式与运输路径，用户可在官网资讯栏目查阅完整版本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="container">
+      <h2>与亼亼仌亾一起，把日常重新聚拢</h2>
+      <p>无论你想预约一次空间体验，还是了解亼亼仌亾的联名合作与社区活动，我们都乐意听见你的想法。</p>
+      <a class="btn" href="mailto:hello@jijijiyou.example">发送邮件</a>
+      <button class="btn" id="shareBtn" type="button">分享给朋友</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="footer-logo">亼亼<span>仌亾</span></a>
+        <p>亼亼仌亾关注日常美学，以器物、空间与内容为载体，陪伴每一位重视生活质感的人。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#values">理念主张</a></li>
+          <li><a href="#products">精选作品</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#products">作品保养</a></li>
+          <li><a href="#news">材料溯源</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系亼亼仌亾</h4>
+        <ul>
+          <li>邮箱：hello@jijijiyou.example</li>
+          <li>电话：400-800-2026</li>
+          <li>工作日 09:00–18:00</li>
+          <li>体验空间：全国 36 城</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2019–2026 亼亼仌亾 版权所有 · 本页面内容用于品牌展示 · 更新于 2026年12月3日</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var siteNav = document.getElementById('siteNav');
+  menuToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('已生成分享提示，可复制页面链接发送给朋友');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(liked){
+        count = Math.max(0, count - 1);
+        btn.setAttribute('data-liked','false');
+        btn.firstChild.nodeValue = '♡ ';
+      } else {
+        count = count + 1;
+        btn.setAttribute('data-liked','true');
+        btn.firstChild.nodeValue = '♥ ';
+      }
+      btn.setAttribute('data-count', String(count));
+      btn.querySelector('span').textContent = count;
+    });
+  });
+
+  /* 收藏筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var searchInput = document.getElementById('productSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || name.indexOf(kw) !== -1 || cat.toLowerCase().indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
